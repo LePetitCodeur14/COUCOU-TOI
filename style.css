@@ -1,0 +1,9 @@
+#registre-link {
+	background-color: grey;
+	color: black;
+	padding: 10px 20px;
+	text-decoration: none;
+	border-radius: 5px;
+	display: inline-block;
+	font-size: 16px;
+}
